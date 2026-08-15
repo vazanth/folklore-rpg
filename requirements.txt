@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+torchaudio
+transformers
+datasets
+librosa
+soundfile
+accelerate
+evaluate
+scikit-learn
+tensorboard

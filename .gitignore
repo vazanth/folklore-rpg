@@ -1,0 +1,6 @@
+.venv
+learnings
+__pycache__
+models
+.agents
+folklore-rpg-mentor-prompt.md
